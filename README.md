@@ -1,6 +1,6 @@
 # ePaddle mobile (Flutter)
 
-Repository: **dragonmobile** ([ATOMY-LAB](https://github.com/ATOMY-LAB)). This tree is the standalone Flutter app (GPS + IMU); the **dragonsoul** monorepo remains focused on further EasyGPS hardware/software work.
+Repository: **[DragonMobile](https://github.com/ATOMY-LAB/DragonMobile)** (ATOMY-LAB). This tree is the standalone Flutter app (GPS + IMU); the **DragonSoul** monorepo remains focused on further EasyGPS hardware/software work.
 
 Minimal **local-only** session app: GPS + accelerometer, live metrics (speed, SPM, DPS, distance) computed on-device in [`lib/metrics/paddle_metrics.dart`](lib/metrics/paddle_metrics.dart). No companion server or mockup UI.
 

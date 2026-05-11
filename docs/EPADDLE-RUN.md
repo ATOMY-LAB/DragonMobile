@@ -1,6 +1,6 @@
 # ePaddle mobile (Flutter)
 
-Minimal **local-only** Flutter project ([dragonmobile](https://github.com/ATOMY-LAB/dragonmobile)): GPS + accelerometer during a session, with boatconnect-style live metrics computed on-device (see [`lib/metrics/paddle_metrics.dart`](../lib/metrics/paddle_metrics.dart)).
+Minimal **local-only** Flutter project ([DragonMobile](https://github.com/ATOMY-LAB/DragonMobile)): GPS + accelerometer during a session, with boatconnect-style live metrics computed on-device (see [`lib/metrics/paddle_metrics.dart`](../lib/metrics/paddle_metrics.dart)).
 
 ## Native iOS Run
 

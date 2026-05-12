@@ -2,11 +2,22 @@
 
 Repository: **[DragonMobile](https://github.com/ATOMY-LAB/DragonMobile)** (ATOMY-LAB). This tree is the standalone Flutter app (GPS + IMU); the **DragonSoul** monorepo remains focused on further EasyGPS hardware/software work.
 
+## Development environments
+
+Native shells live in two folders (shared Dart code stays in **`lib/`**):
+
+| Platform | Path | IDE entry |
+|----------|------|-----------|
+| **iOS** | [`ios/`](ios/) | Open [`ios/Runner.xcworkspace`](ios/Runner.xcworkspace) in Xcode |
+| **Android** | [`android/`](android/) | Open the [`android/`](android/) folder in Android Studio |
+
+See **[docs/development/README.md](docs/development/README.md)** for commands, bundle/application IDs, and links to [iOS](docs/development/ios.md) vs [Android](docs/development/android.md) details.
+
 Minimal **local-only** session app: GPS + accelerometer, live metrics (speed, SPM, DPS, distance) computed on-device in [`lib/metrics/paddle_metrics.dart`](lib/metrics/paddle_metrics.dart). No companion server or mockup UI.
 
-Native iOS is the supported runtime for real telemetry. The app uses foreground location and motion sensors while recording; background location is not enabled.
+Telemetry uses native GPS + sensors on device. **iOS** is the primary reference runtime; **Android** (`android/`) is included for emulator/device builds and CI. Foreground location and motion are used while recording; background location is not enabled.
 
-See [docs/EPADDLE-RUN.md](docs/EPADDLE-RUN.md) for iOS run, signing, and TestFlight notes.
+See [docs/EPADDLE-RUN.md](docs/EPADDLE-RUN.md) for run, signing, and TestFlight notes (iOS-focused).
 
 ## Next steps
 

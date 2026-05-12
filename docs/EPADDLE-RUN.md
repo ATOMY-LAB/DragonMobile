@@ -2,6 +2,8 @@
 
 Minimal **local-only** Flutter project ([DragonMobile](https://github.com/ATOMY-LAB/DragonMobile)): GPS + accelerometer during a session, with boatconnect-style live metrics computed on-device (see [`lib/metrics/paddle_metrics.dart`](../lib/metrics/paddle_metrics.dart)).
 
+Platform-specific paths and IDE entry points: **[development/README.md](development/README.md)** (iOS vs Android).
+
 ## Native iOS Run
 
 ```bash
